@@ -70,6 +70,7 @@
           <p class="eyebrow">Selected work</p>
           <h2 id="work-title">Stages, screens and spaces</h2>
         </div>
+        {{ partial "v2/spotlight.html" . }}
         {{ partial "v2/work-grid.html" (dict "items" (where . "featured" true)) }}
       </div>
     </section>

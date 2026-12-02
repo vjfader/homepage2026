@@ -265,6 +265,24 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: var(--accent);
 }
 
+/* ---------- Spotlight (featured interactive project) ---------- */
+.spotlight {
+  display: grid; gap: clamp(1.5rem, 4vw, 3rem);
+  grid-template-columns: 1fr; align-items: center;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  margin-bottom: clamp(2.5rem, 5vw, 3.5rem);
+  background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.spotlight-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: calc(var(--radius) - 4px); }
+.spotlight-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
+.spotlight-media:hover img { transform: scale(1.03); }
+.spotlight-body { max-width: 30rem; }
+.spotlight-body h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.spotlight-body > p:not(.eyebrow) { color: var(--muted); margin-top: 0.75rem; }
+.spotlight-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.5rem; }
+@media (min-width: 900px) { .spotlight { grid-template-columns: 7fr 5fr; } }
+
 /* ---------- Video (click to play) ---------- */
 .video {
   position: relative; display: block;

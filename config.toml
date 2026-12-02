@@ -64,10 +64,14 @@ description = "VJ Fader (James Cui) is a Berlin-based motion designer, stage des
     url = "/stage-design/"
   [[menu.footer]]
     weight = 4
+    name = "Marble Run Visualizer"
+    url = "https://marbles.vjfader.com/jazz-club"
+  [[menu.footer]]
+    weight = 5
     name = "About"
     url = "/#about"
   [[menu.footer]]
-    weight = 5
+    weight = 6
     name = "Contact"
     url = "/#contact"
 

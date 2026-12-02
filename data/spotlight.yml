@@ -1,0 +1,14 @@
+# Featured interactive project, shown at the top of "Selected work" on the homepage.
+# Set enable: false to hide it. Image lives in assets/images/ (resized automatically).
+enable: true
+eyebrow: Interactive · Real-time 3D
+title: Marble Run Visualizer
+summary: A music-driven marble machine. It reads the rhythm and structure of any song and turns them into a chain reaction you can watch, built live in the browser.
+image: spotlight/marble-run.jpg 
+alt: Marble Run Visualizer, a music-driven marble machine scene
+url: https://marbles.vjfader.com/jazz-club
+cta: Launch the visualizer
+# Optional secondary link (e.g. YouTube playlist). Leave url empty to hide it.
+secondary:
+  label: Watch on YouTube
+  url: "https://www.youtube.com/playlist?list=PLAMPaZ625WdE"

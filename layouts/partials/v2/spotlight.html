@@ -1,0 +1,17 @@
+{{- /* Featured interactive project linking out. Data: data/spotlight.yml */ -}}
+{{- with site.Data.spotlight -}}{{- if .enable -}}
+<article class="spotlight">
+  <a class="spotlight-media" href="{{ .url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+    {{ partial "v2/img.html" (dict "src" .image "alt" "" "widths" (slice 640 960 1280) "sizes" "(min-width: 900px) 680px, 100vw") }}
+  </a>
+  <div class="spotlight-body">
+    {{ with .eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h3>{{ .title }}</h3>
+    <p>{{ .summary }}</p>
+    <div class="spotlight-actions">
+      <a class="btn" href="{{ .url }}" target="_blank" rel="noopener">{{ .cta | default "Open project" }} {{ partial "v2/icon.html" "arrow-up-right" }}<span class="sr-only"> (opens in a new tab)</span></a>
+      {{ with .secondary }}{{ if .url }}<a class="link-muted spotlight-secondary" href="{{ .url }}" target="_blank" rel="noopener">{{ .label | default "Watch on YouTube" }}<span class="sr-only"> (opens in a new tab)</span></a>{{ end }}{{ end }}
+    </div>
+  </div>
+</article>
+{{- end -}}{{- end -}}
